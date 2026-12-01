@@ -70,8 +70,8 @@ BRANDS = [
          email="sale@njmcmedicsupp.com", wa_num="+86 132 4453 6191", wa_url="https://wa.me/8613244536191"),
     dict(name="PharmaTrust", site="pharmatrust.tech", url="https://pharmatrust.tech",
          email="info@pharmatrust.tech", wa_num=None, wa_url=None),
-    dict(name="AI Employees", site="phmnai.com", url="https://phmnai.com",
-         email="contact@phmnai.com", wa_num=None, wa_url=None),  # 188 = AI Employees only, never on a medical site (owner 11 Nov 2026)
+    dict(name="Manzuma", site="phmnai.com", url="https://phmnai.com",
+         email="contact@phmnai.com", wa_num=None, wa_url=None),  # 188 = Manzuma only, never on a medical site (owner 11 Nov 2026)
 ]
 
 # -------------------------------------------------------------------- index
@@ -112,7 +112,7 @@ GIFTS = [
           callout=["Nobody can promise you page one. Not Google. Not ChatGPT. Not me.",
                    "AI can write your pages fast. But only you know your facts. So read every line before it goes online.",
                    "The AI writes. You decide."],
-          service=("If you want help with your website or its pages, AI Employees does this work.", "phmnai.com", "https://phmnai.com/"),
+          service=("If you want help with your website or its pages, Manzuma does this work.", "phmnai.com", "https://phmnai.com/"),
           card="The five-point checklist from the video. Check your website tonight."),
   ar=dict(title="5 أشياء يحتاجها كل موقع شركة",
           desc="قائمة النقاط الخمس من الفيديو 4: التواصل في كل صفحة، صفحة لكل منتج، أسئلة المشترين مع الإجابات، معلومات الشركة بوضوح، لغات مشتريك.",
@@ -130,7 +130,7 @@ GIFTS = [
           callout=["لا أحد يستطيع أن يعدك بالصفحة الأولى. لا جوجل، ولا ChatGPT، ولا أنا.",
                    "يمكن للذكاء الاصطناعي أن يكتب صفحاتك بسرعة. لكن أنت وحدك تعرف معلوماتك. فاقرأ كل سطر قبل أن يُنشر.",
                    "الذكاء الاصطناعي يكتب، وأنت تقرر."],
-          service=("إن أردت مساعدة في موقعك أو صفحاته، فهذا عمل AI Employees.", "phmnai.com/ar", "https://phmnai.com/ar"),
+          service=("إن أردت مساعدة في موقعك أو صفحاته، فهذا عمل منظومة.", "phmnai.com/ar", "https://phmnai.com/ar"),
           card="قائمة النقاط الخمس من الفيديو. افحص موقعك الليلة."),
   zh=dict(title="企业网站必备 5 点",
           desc="第 4 集的 5 点清单：每页都有联系方式，每个产品一个页面，买家常问的问题和答案，公司信息写清楚，用买家的语言。",
@@ -148,7 +148,7 @@ GIFTS = [
           callout=["没有人能保证排在第一页。谷歌不能，ChatGPT 不能，我也不能。",
                    "AI 能很快写出你的网页。但只有你清楚自己公司的真实情况。所以上线前，每一行都要读一遍。",
                    "AI 负责写，你来决定。"],
-          service=("如果你需要网站或网页内容方面的帮助，AI Employees 可以做这件事。", "phmnai.com", "https://phmnai.com/"),
+          service=("如果你需要网站或网页内容方面的帮助，Manzuma 可以做这件事。", "phmnai.com", "https://phmnai.com/"),
           card="视频里的 5 点清单。今晚就检查你的网站。"),
  ),
  dict(slug="first-message", video=6, pdf="your-first-message-to-a-new-buyer-5-lines", kind="template",
@@ -170,7 +170,7 @@ GIFTS = [
                       "Then write again, where buyers chat. WhatsApp. WeChat. Not only e-mail."])],
           callout=["Will this work? I do not know. We are testing it now.",
                    "AI can write the e-mail. You decide what is true, and what you send."],
-          service=("If you want help writing to buyers and answering them on WhatsApp, AI Employees does this work.", "phmnai.com", "https://phmnai.com/"),
+          service=("If you want help writing to buyers and answering them on WhatsApp, Manzuma does this work.", "phmnai.com", "https://phmnai.com/"),
           card="The template from the video. Copy it, fill the brackets, send it."),
   ar=dict(title="رسالتك الأولى إلى مشترٍ جديد: 5 أسطر",
           desc="رسالة أولى من خمسة أسطر من الفيديو 6: ماذا تصنع ولمن، من أنت، معلومة تفيدهم، سؤال واحد، ورقم واتساب أو وي تشات.",
@@ -190,7 +190,7 @@ GIFTS = [
                       "ثم اكتب مرة أخرى حيث يتكلم المشترون. واتساب. وي تشات. ليس البريد فقط."])],
           callout=["هل سينجح هذا؟ لا أعرف. نجربه الآن.",
                    "يمكن للذكاء الاصطناعي أن يكتب الرسالة. وأنت تقرر ما هو صحيح، وما ترسله."],
-          service=("إن أردت مساعدة في الكتابة إلى المشترين والرد عليهم على واتساب، فهذا عمل AI Employees.", "phmnai.com/ar", "https://phmnai.com/ar"),
+          service=("إن أردت مساعدة في الكتابة إلى المشترين والرد عليهم على واتساب، فهذا عمل منظومة.", "phmnai.com/ar", "https://phmnai.com/ar"),
           card="النموذج من الفيديو. انسخه، واملأ الأقواس، وأرسله."),
   zh=dict(title="给新买家的第一条消息：5 行",
           desc="第 6 集的 5 行开发信模板：做什么产品、卖给谁，你是谁，一条有用信息，一个问题，你的 WhatsApp 或微信。",
@@ -210,7 +210,7 @@ GIFTS = [
                       "然后在买家聊天的地方再写一次。WhatsApp。微信。不只是邮件。"])],
           callout=["这样有用吗？我不知道。我们正在测试。",
                    "AI 可以写邮件。什么是真的、发什么，你来决定。"],
-          service=("如果你需要有人帮你写给买家、并在 WhatsApp 上回复，AI Employees 可以做这件事。", "phmnai.com", "https://phmnai.com/"),
+          service=("如果你需要有人帮你写给买家、并在 WhatsApp 上回复，Manzuma 可以做这件事。", "phmnai.com", "https://phmnai.com/"),
           card="视频里的模板。复制，填好括号，发出去。"),
  ),
 ]

@@ -10,7 +10,7 @@ $checks = [
     'NJMC website' => 'https://njmcmedicsupp.com/',
     'PharmaTrust website' => 'https://pharmatrust.tech/',
     'OpteLux shop' => 'https://optelux.com/',
-    'AI Employees website' => 'https://phmnai.com/',
+    'Manzuma website' => 'https://phmnai.com/',
 ];
 // Above public_html: the Git deploy deletes anything inside it that is not in the repo.
 $stateFile = dirname(__DIR__, 2) . '/mini-ai-watch-state.json';
