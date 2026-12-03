@@ -28,7 +28,6 @@ only be written well by quoting a number he cannot source, it is not ready.
 
 | # | Slug | Badge (EN) | Working title | The question it answers |
 |---|------|-----------|---------------|--------------------------|
-| 12 | `writing-science-of-trust` | Practice | Why I do not trust a number whose derivation I cannot see | How do you decide whether to trust a test result? |
 
 ## Used
 
@@ -45,3 +44,4 @@ only be written well by quoting a number he cannot source, it is not ready.
 | `writing-yemen-pharmacy-shelf` | 5 November 2026 |
 | `writing-stability-data-means` | 12 November 2026 |
 | `writing-counterfeit-vs-substandard` | 28 November 2026 |
+| `writing-science-of-trust` | 3 December 2026 |
