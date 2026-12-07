@@ -1,0 +1,108 @@
+{
+ "slug": "insights-free-sale-certificates-legalisation",
+ "date": "2026-12-07",
+ "reference": "insights-dmf-cep-api-documents.html",
+ "en": {
+  "title": "Free Sale Certificate Legalisation for Medical Imports",
+  "description": "A free sale certificate states a product is lawfully sold in its home country. Importers often need it legalised, by apostille or consular chain, before filing.",
+  "h1": "Free sale certificates, legalisation and the paperwork that delays a shipment",
+  "summary": "The free sale certificate is short and looks routine, yet it is the document most likely to hold up a medical import. What it states, who issues it, and how legalisation works.",
+  "question": "What is a free sale certificate and when does it need legalising?",
+  "answer": "A free sale certificate is an official statement from the exporting country that a named product from a named manufacturer is lawfully marketed there. It needs legalising whenever the importing regulator or customs requires it, usually by apostille where both countries belong to the Apostille Convention, or otherwise through a notarial, ministry and consular chain.",
+  "badge": "Documentation",
+  "published": "Published 7 December 2026",
+  "body": "<p>A shipment of medical devices or consumables can be built, inspected and booked, and still sit waiting because one sheet of paper is not in the form the importing country expects. That sheet is very often the free sale certificate. It is short, it looks routine, and it is the document most likely to be issued in the wrong name, for the wrong product list, or without the stamps the regulator at the other end requires.</p>\n<p>The rules for which markets ask for a free sale certificate, which authority may issue it and how long it is accepted differ by country and by product type, and they change. Treat what follows as the shape of the problem, and confirm the current requirement with the regulator in your own market before you plan a registration or a shipment around it.</p>\n<!-- TODO-OWNER: verify which importing markets require a free sale certificate for this product type, and how recently it must have been issued -->\n\n<h2>What does a free sale certificate actually state?</h2>\n<p>A free sale certificate is a statement by an authority in the exporting country that a named product, made by a named manufacturer, may be lawfully placed on the market there. Its purpose is to reassure the importing regulator that the product is not something its home country has refused or never allowed. Depending on the exporting country it may be called a certificate of free sale, a certificate for export or a certificate to a foreign government, and some regulators issue it only for products they have already registered or listed.</p>\n<p>What it does not state matters as much. It is not a quality certificate, it says nothing about a particular batch, and it does not replace the registration the importing country requires. Our note on <a href=\"/insights-ce-fda-sfda-explained.html\">what CE, FDA and SFDA each tell you</a> explains how home market approval and import market approval relate.</p>\n\n<h3>Medicines use a different certificate</h3>\n<p>For finished medicines, many importing regulators ask for a certificate of a pharmaceutical product in the format of the WHO certification scheme rather than a general free sale certificate. It carries more detail, including the manufacturing site and the product's licence status. Check which of the two your regulator wants before anyone applies, because one cannot stand in for the other.</p>\n\n<h2>Who issues it, and who has to apply?</h2>\n<p>The certificate is issued by a public authority in the exporting country, or in some countries by a chamber of commerce or another body the authority recognises. The application is normally made by the manufacturer or by the party legally responsible for placing the product on the market. A trader or distributor usually cannot obtain one in its own name for a product it did not make, which is one more reason to know whether you are buying from the source; our note on <a href=\"/insights-manufacturer-or-trader.html\">telling a manufacturer from a trading company</a> covers how to check.</p>\n<p>The importing regulator may also expect the certificate to come from the country where the product is made, not simply the country it ships from. Where those differ, ask early which country's certificate will be accepted.</p>\n\n<h2>Free sale certificate legalisation for medical imports: when is it needed?</h2>\n<p>Legalisation is the process by which a document issued in one country is authenticated so that authorities in another country will accept it. A free sale certificate needs it whenever the importing regulator or customs authority says so, which in many markets is the default for any foreign official document submitted with a registration file or an import permit application.</p>\n\n<h3>The apostille route</h3>\n<p>Where both the exporting and the importing country are parties to the Apostille Convention, a single apostille added by the designated authority in the exporting country usually takes the place of the longer chain. Confirm that the importing regulator accepts an apostille for this purpose, as practice is not always uniform even between member countries.</p>\n<!-- TODO-OWNER: verify current Apostille Convention membership for both the exporting and the importing country -->\n\n<h3>The consular chain</h3>\n<p>Where the apostille route is not available, the document passes through a sequence of authentications. Typically it is notarised or certified by the issuing body, then authenticated by the foreign affairs ministry of the exporting country, then legalised by the embassy or consulate of the importing country. Each step confirms the signature of the step before it, so the order cannot be changed, and an error found at the end usually means starting again.</p>\n\n<div class=\"callout\">\n<p><strong>Settle the exact wording before anyone applies.</strong> The manufacturer's name and address, the product names, the model numbers and the language should match your registration file letter for letter. Once a certificate has been through legalisation, correcting a single word means a new certificate and the whole chain again.</p>\n</div>\n\n<h2>Why do free sale certificates delay shipments?</h2>\n<p>Most delays come from a small number of mismatches, and all of them are preventable if the documents are compared side by side before the certificate is requested.</p>\n<h3>The names do not match</h3>\n<p>The manufacturer's legal name on the certificate differs from the name on the registration application, the labels or the commercial invoice. A trading name, an old company name or a shortened address is enough for a reviewer to query it.</p>\n<h3>The product list is incomplete</h3>\n<p>The certificate covers a product family but omits the specific models, sizes or codes being imported. A regulator will usually accept only what is named.</p>\n<h3>The certificate is too old</h3>\n<p>Many regulators accept a free sale certificate only if it was issued recently, and some count from the date of issue rather than the date of legalisation. Check the current expectation for your market and time the application accordingly.</p>\n<h3>Copies, originals and translations</h3>\n<p>Some authorities want the legalised original, others a certified copy, and many want a certified translation into the official language, sometimes legalised in turn. Asking which form is needed before the courier is booked saves a round trip.</p>\n\n<h2>What should a buyer ask for before the order?</h2>\n<p>Ask the supplier, before you commit, whether the manufacturer can obtain a free sale certificate for the exact products you intend to import, from which authority, and how long issue and legalisation usually take on their side. Send them the names, models and wording your registration file uses, and ask for a draft or a scan of a previous certificate to check against it. Agree who pays for legalisation and translation, and who carries the cost if a certificate has to be reissued because of an error on the supplier's side.</p>\n<p>Where the certificate supports a device registration, keep it consistent with the rest of the file; our notes on the <a href=\"/insights-device-technical-file.html\">medical device technical file</a> and on <a href=\"/insights-sfda-medical-device-registration.html\">SFDA registration for devices and consumables</a> show where it sits.</p>\n\n<p>Supporting documents, including free sale certificates, are among the papers we check against the buyer's requirements before goods are offered, through our <a href=\"/medical-equipment.html\">medical equipment</a> and <a href=\"/medical-consumables.html\">medical consumables</a> supply. If you are preparing an import file and want the documents reviewed side by side, our <a href=\"/consultancy.html\">consultancy service</a> can help.</p>",
+  "faq": [
+   [
+    "Can a trading company provide a free sale certificate?",
+    "Usually not in its own name for a product it did not make. The certificate is normally applied for by the manufacturer or the party legally responsible for placing the product on the market. A trader can obtain a copy from the manufacturer and pass it on, but the certificate itself should name the manufacturer, and you should check that it does."
+   ],
+   [
+    "Is a free sale certificate the same as a certificate of pharmaceutical product?",
+    "No. A certificate of pharmaceutical product follows the WHO certification scheme format and is used mainly for finished medicines; it carries more detail, including the manufacturing site and licence status. A free sale certificate is a shorter statement that a product is lawfully marketed. Ask your regulator which one it wants, because one does not replace the other."
+   ],
+   [
+    "Does a free sale certificate prove the product is good quality?",
+    "No. It confirms legal market status in the exporting country, not the quality of any batch. Quality evidence comes from other documents: the manufacturer's quality system certification, the technical file or registration dossier, and the batch certificate of analysis or conformance. Read the free sale certificate alongside those, not instead of them."
+   ],
+   [
+    "What happens if a legalised certificate contains an error?",
+    "In most cases it cannot be corrected by hand or by a covering letter. The manufacturer applies for a new certificate and it goes through the full legalisation chain again, which is why the wording should be agreed against your registration file before the first application is made."
+   ]
+  ],
+  "faq_heading": "Frequently asked questions",
+  "related": [
+   [
+    "/insights-ce-fda-sfda-explained.html",
+    "CE, FDA and SFDA explained",
+    "What each approval tells you, and what it does not."
+   ],
+   [
+    "/insights-sfda-medical-device-registration.html",
+    "SFDA device registration",
+    "Registering devices and consumables for import."
+   ],
+   [
+    "/consultancy.html",
+    "Consultancy",
+    "Sourcing and compliance support."
+   ]
+  ]
+ },
+ "ar": {
+  "title": "تصديق شهادة البيع الحر لاستيراد المنتجات الطبية",
+  "description": "شهادة البيع الحر بيان رسمي بأن المنتج يُباع قانونياً في بلده الأصلي. وكثيراً ما يلزم تصديقها بالأبوستيل أو بسلسلة التصديق القنصلي قبل تقديم ملف الاستيراد.",
+  "h1": "شهادات البيع الحر والتصديق والأوراق التي تؤخر الشحنة",
+  "summary": "شهادة البيع الحر قصيرة وتبدو روتينية، لكنها المستند الأكثر قابلية لتعطيل استيراد المنتجات الطبية. ماذا تقول، ومن يصدرها، وكيف يجري تصديقها.",
+  "question": "ما شهادة البيع الحر، ومتى تحتاج إلى تصديق؟",
+  "answer": "شهادة البيع الحر بيان رسمي من بلد التصدير يفيد بأن منتجاً مسمى من صنع مصنّع مسمى يُسوَّق هناك بصورة قانونية. وتحتاج إلى التصديق متى طلبت ذلك الجهة التنظيمية أو الجمارك في بلد الاستيراد، وغالباً يكون ذلك بالأبوستيل إذا كان البلدان طرفين في اتفاقية الأبوستيل، وإلا فعبر سلسلة تبدأ بكاتب العدل ثم وزارة الخارجية ثم القنصلية.",
+  "badge": "التوثيق",
+  "published": "نُشر في 7 ديسمبر 2026",
+  "body": "<p>قد تُصنَّع شحنة من الأجهزة أو المستهلكات الطبية وتُفحص ويُحجز لها مكان على السفينة، ثم تبقى منتظرة لأن ورقة واحدة ليست بالشكل الذي يتوقعه بلد الاستيراد. وكثيراً ما تكون هذه الورقة شهادة البيع الحر. فهي قصيرة وتبدو إجراءً روتينياً، لكنها المستند الأكثر عرضة لأن يصدر باسم خاطئ، أو بقائمة منتجات خاطئة، أو دون الأختام التي تطلبها الجهة التنظيمية في الطرف الآخر.</p>\n<p>تختلف القواعد من بلد إلى آخر ومن نوع منتج إلى آخر في تحديد الأسواق التي تطلب شهادة البيع الحر، والجهة المخولة بإصدارها، والمدة التي تُقبل خلالها، كما أنها تتغير. فاعتبر ما يلي صورة عامة للمسألة، وتحقق من المتطلب الحالي لدى الجهة التنظيمية في سوقك قبل أن تخطط لتسجيل أو شحنة على أساسه.</p>\n<!-- TODO-OWNER: verify which importing markets require a free sale certificate for this product type, and how recently it must have been issued -->\n\n<h2>ماذا تقول شهادة البيع الحر فعلاً؟</h2>\n<p>شهادة البيع الحر بيان صادر عن جهة رسمية في بلد التصدير يفيد بأن منتجاً مسمى، من صنع مصنّع مسمى، يجوز طرحه في السوق هناك بصورة قانونية. والغرض منها طمأنة الجهة التنظيمية في بلد الاستيراد إلى أن المنتج ليس مما رفضه بلده الأصلي أو لم يسمح به قط. وقد تحمل أسماء مختلفة بحسب بلد التصدير، مثل شهادة التصدير أو الشهادة الموجهة إلى حكومة أجنبية، وبعض الجهات التنظيمية لا تصدرها إلا لمنتجات سبق تسجيلها أو إدراجها لديها.</p>\n<p>وما لا تقوله الشهادة مهم بالقدر نفسه. فهي ليست شهادة جودة، ولا تتحدث عن تشغيلة بعينها، ولا تغني عن التسجيل الذي يطلبه بلد الاستيراد. وتشرح مقالتنا عن <a href=\"/ar/insights-ce-fda-sfda-explained.html\">ما تخبرك به شهادات CE وFDA وSFDA</a> العلاقة بين موافقة السوق الأصلية وموافقة سوق الاستيراد.</p>\n\n<h3>الأدوية تستخدم شهادة مختلفة</h3>\n<p>في حالة الأدوية الجاهزة، تطلب جهات تنظيمية كثيرة شهادة منتج صيدلاني وفق نموذج نظام الشهادات لمنظمة الصحة العالمية بدلاً من شهادة البيع الحر العامة. وهي تتضمن تفاصيل أكثر، منها موقع التصنيع وحالة ترخيص المنتج. فتحقق من أي الشهادتين تطلبها الجهة التنظيمية في سوقك قبل أن يتقدم أحد بالطلب، لأن إحداهما لا تقوم مقام الأخرى.</p>\n\n<h2>من يصدرها، ومن يجب أن يتقدم بطلبها؟</h2>\n<p>تصدر الشهادة عن جهة حكومية في بلد التصدير، أو في بعض البلدان عن غرفة تجارية أو جهة أخرى تعترف بها السلطة المختصة. ويتقدم بالطلب في العادة المصنّع أو الطرف المسؤول قانونياً عن طرح المنتج في السوق. أما الشركة التجارية أو الموزع فلا يستطيع عادة الحصول عليها باسمه لمنتج لم يصنعه، وهذا سبب إضافي لمعرفة ما إذا كنت تشتري من المصدر نفسه، وتشرح مقالتنا عن <a href=\"/ar/insights-manufacturer-or-trader.html\">التمييز بين المصنّع والشركة التجارية</a> طريقة التحقق.</p>\n<p>وقد تتوقع الجهة التنظيمية في بلد الاستيراد أن تصدر الشهادة من البلد الذي صُنع فيه المنتج، لا من البلد الذي شُحن منه فحسب. فإذا اختلف البلدان، فاسأل مبكراً عن شهادة أي بلد ستُقبل.</p>\n\n<h2>تصديق شهادة البيع الحر لاستيراد المنتجات الطبية: متى يلزم؟</h2>\n<p>التصديق هو الإجراء الذي يُوثَّق به مستند صادر في بلد ما حتى تقبله السلطات في بلد آخر. وتحتاج شهادة البيع الحر إليه متى طلبت ذلك الجهة التنظيمية أو الجمارك في بلد الاستيراد، وهو في أسواق كثيرة الأصل في كل مستند رسمي أجنبي يُقدَّم مع ملف تسجيل أو طلب إذن استيراد.</p>\n\n<h3>طريق الأبوستيل</h3>\n<p>إذا كان بلد التصدير وبلد الاستيراد كلاهما طرفين في اتفاقية الأبوستيل، فإن أبوستيل واحداً تضيفه الجهة المعينة في بلد التصدير يحل عادة محل السلسلة الأطول. وتأكد من أن الجهة التنظيمية في بلد الاستيراد تقبل الأبوستيل لهذا الغرض، فالممارسة ليست موحدة دائماً حتى بين الدول الأعضاء.</p>\n<!-- TODO-OWNER: verify current Apostille Convention membership for both the exporting and the importing country -->\n\n<h3>سلسلة التصديق القنصلي</h3>\n<p>إذا لم يكن طريق الأبوستيل متاحاً، يمر المستند بسلسلة من التوثيقات. ففي العادة يُوثَّق لدى كاتب العدل أو تصادق عليه الجهة المصدرة، ثم تصادق عليه وزارة الخارجية في بلد التصدير، ثم تصدقه سفارة بلد الاستيراد أو قنصليته. وكل خطوة تؤكد توقيع الخطوة التي قبلها، لذلك لا يمكن تغيير الترتيب، وأي خطأ يُكتشف في النهاية يعني عادة البدء من جديد.</p>\n\n<div class=\"callout\">\n<p><strong>اتفق على الصياغة الدقيقة قبل أن يتقدم أحد بالطلب.</strong> ينبغي أن يطابق اسم المصنّع وعنوانه، وأسماء المنتجات، وأرقام الطرازات، ولغة الشهادة ما ورد في ملف التسجيل حرفاً بحرف. فبعد أن تمر الشهادة بالتصديق، يعني تصحيح كلمة واحدة شهادة جديدة والسلسلة كلها من جديد.</p>\n</div>\n\n<h2>لماذا تؤخر شهادات البيع الحر الشحنات؟</h2>\n<p>معظم التأخير يأتي من عدد قليل من حالات عدم التطابق، وكلها يمكن تجنبها إذا قورنت المستندات جنباً إلى جنب قبل طلب الشهادة.</p>\n<h3>الأسماء غير متطابقة</h3>\n<p>يختلف الاسم القانوني للمصنّع في الشهادة عن الاسم الوارد في طلب التسجيل أو على الملصقات أو في الفاتورة التجارية. ويكفي اسم تجاري، أو اسم قديم للشركة، أو عنوان مختصر لكي يثير المراجع سؤالاً.</p>\n<h3>قائمة المنتجات ناقصة</h3>\n<p>تغطي الشهادة عائلة منتجات لكنها تُغفل الطرازات أو المقاسات أو الرموز المحددة التي تُستورد. والجهة التنظيمية لا تقبل في العادة إلا ما ذُكر بالاسم.</p>\n<h3>الشهادة قديمة</h3>\n<p>جهات تنظيمية كثيرة لا تقبل شهادة البيع الحر إلا إذا صدرت حديثاً، وبعضها يحسب المدة من تاريخ الإصدار لا من تاريخ التصديق. فتحقق من التوقع الحالي في سوقك ورتّب موعد الطلب على أساسه.</p>\n<h3>الأصول والنسخ والترجمات</h3>\n<p>بعض السلطات تريد الأصل المصدّق، وبعضها نسخة مصدقة، وكثير منها يطلب ترجمة معتمدة إلى اللغة الرسمية، وأحياناً تحتاج الترجمة نفسها إلى تصديق. والسؤال عن الشكل المطلوب قبل حجز شركة الشحن السريع يوفر رحلة ذهاب وإياب.</p>\n\n<h2>ماذا ينبغي أن يطلب المشتري قبل الطلبية؟</h2>\n<p>اسأل المورّد قبل أن تلتزم: هل يستطيع المصنّع الحصول على شهادة بيع حر للمنتجات التي تنوي استيرادها بعينها، ومن أي جهة، وكم يستغرق الإصدار والتصديق عادة من جهتهم. وأرسل إليهم الأسماء والطرازات والصياغة المستخدمة في ملف التسجيل، واطلب مسودة أو نسخة ممسوحة من شهادة سابقة لمقارنتها بها. واتفقا على من يتحمل تكلفة التصديق والترجمة، ومن يتحمل التكلفة إذا اضطر الأمر إلى إعادة إصدار الشهادة بسبب خطأ من جهة المورّد.</p>\n<p>وإذا كانت الشهادة تدعم تسجيل جهاز طبي، فاحرص على اتساقها مع بقية الملف، وتبين مقالتانا عن <a href=\"/ar/insights-device-technical-file.html\">الملف الفني للجهاز الطبي</a> وعن <a href=\"/ar/insights-sfda-medical-device-registration.html\">تسجيل الأجهزة والمستهلكات لدى هيئة الغذاء والدواء</a> موقعها منه.</p>\n\n<p>المستندات الداعمة، ومنها شهادات البيع الحر، من الأوراق التي نراجعها مقابل متطلبات المشتري قبل عرض البضائع، من خلال توريد <a href=\"/ar/medical-equipment.html\">المعدات الطبية</a> و<a href=\"/ar/medical-consumables.html\">المستهلكات الطبية</a>. وإذا كنت تعد ملف استيراد وتريد مراجعة المستندات جنباً إلى جنب، فإن <a href=\"/ar/consultancy.html\">خدمة الاستشارات</a> لدينا يمكن أن تساعدك.</p>",
+  "faq": [
+   [
+    "هل تستطيع الشركة التجارية تقديم شهادة بيع حر؟",
+    "ليس باسمها في العادة لمنتج لم تصنعه. فالذي يتقدم بطلب الشهادة عادة هو المصنّع أو الطرف المسؤول قانونياً عن طرح المنتج في السوق. ويمكن للشركة التجارية أن تحصل على نسخة من المصنّع وتسلمها إليك، لكن الشهادة نفسها ينبغي أن تذكر اسم المصنّع، وعليك أن تتحقق من ذلك."
+   ],
+   [
+    "هل شهادة البيع الحر هي نفسها شهادة المنتج الصيدلاني؟",
+    "لا. شهادة المنتج الصيدلاني تتبع نموذج نظام الشهادات لمنظمة الصحة العالمية وتُستخدم أساساً للأدوية الجاهزة، وتتضمن تفاصيل أكثر منها موقع التصنيع وحالة الترخيص. أما شهادة البيع الحر فبيان أقصر بأن المنتج يُسوَّق بصورة قانونية. فاسأل الجهة التنظيمية في سوقك عن الشهادة التي تريدها، لأن إحداهما لا تغني عن الأخرى."
+   ],
+   [
+    "هل تثبت شهادة البيع الحر أن المنتج جيد الجودة؟",
+    "لا. فهي تؤكد الوضع القانوني للمنتج في سوق بلد التصدير، لا جودة أي تشغيلة. أما دليل الجودة فيأتي من مستندات أخرى: شهادة نظام الجودة لدى المصنّع، والملف الفني أو ملف التسجيل، وشهادة التحليل أو المطابقة للتشغيلة. فاقرأ شهادة البيع الحر إلى جانب هذه المستندات، لا بدلاً منها."
+   ],
+   [
+    "ماذا يحدث إذا تبين خطأ في شهادة مصدقة؟",
+    "في معظم الحالات لا يمكن تصحيحها باليد أو برسالة مرفقة. بل يتقدم المصنّع بطلب شهادة جديدة تمر بسلسلة التصديق كاملة من جديد، ولهذا ينبغي الاتفاق على الصياغة ومطابقتها مع ملف التسجيل قبل تقديم الطلب الأول."
+   ]
+  ],
+  "faq_heading": "أسئلة متكررة",
+  "related": [
+   [
+    "/ar/insights-ce-fda-sfda-explained.html",
+    "شرح شهادات CE وFDA وSFDA",
+    "ما تخبرك به كل موافقة وما لا تخبرك به."
+   ],
+   [
+    "/ar/insights-sfda-medical-device-registration.html",
+    "تسجيل الأجهزة لدى هيئة الغذاء والدواء",
+    "تسجيل الأجهزة والمستهلكات للاستيراد."
+   ],
+   [
+    "/ar/consultancy.html",
+    "الاستشارات",
+    "دعم التوريد والامتثال."
+   ]
+  ]
+ },
+ "card": {
+  "en": "What a free sale certificate states, who can obtain one, and how apostille and consular legalisation work, with the mismatches that most often hold up a medical import.",
+  "ar": "ماذا تقول شهادة البيع الحر، ومن يستطيع الحصول عليها، وكيف يجري التصديق بالأبوستيل أو عبر القنصلية، مع حالات عدم التطابق التي تؤخر استيراد المنتجات الطبية أكثر من غيرها."
+ },
+ "card_title": {
+  "en": "Free sale certificates and legalisation",
+  "ar": "شهادات البيع الحر والتصديق"
+ },
+ "backlink_from": "insights-ce-fda-sfda-explained"
+}
