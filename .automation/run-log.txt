@@ -120,3 +120,4 @@
 2026-12-07 step4 gates passed on new pages (first attempt)
 2026-12-07 step5 wired into index/sitemap, backlink from insights-ce-fda-sfda-explained, topics.md updated
 2026-12-07 step6 site-wide gates: only 6 known pre-existing failures remain
+2026-12-07 step7 published: insights-free-sale-certificates-legalisation, en=1132 words, ar=929 words, commit aac21235a0ebdfacb494f6c60e1b8c8488edff12
