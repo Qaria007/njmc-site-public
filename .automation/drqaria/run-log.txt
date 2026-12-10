@@ -30,3 +30,4 @@
 2026-11-12  writing-stability-data-means  1322/1009  56faa655b711f2fa2667fd8fba8acd3003471eb8
 2026-11-28  writing-counterfeit-vs-substandard  1316/1021  0ebbad5a476399501d86be4983587bc461ffdeec
 2026-12-03  writing-science-of-trust  1269/987  9c2e6ed477a79bef20726b9805ffcd884c24d19d
+2026-12-10  queue empty: no unused topic in topics.md, nothing written. Refill the queue.
