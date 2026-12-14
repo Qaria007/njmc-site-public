@@ -128,4 +128,4 @@
 2026-12-14 step4 gates passed on new pages (first attempt)
 2026-12-14 step5 wired into index/sitemap, backlink from insights-quality-agreements-api-supply, topics.md updated
 2026-12-14 step6 site-wide gates: only 6 known pre-existing failures remain
-2026-12-14 step7 published: insights-change-control-supplier-changes, en=1095 words, ar=909 words, commit ba72b0632423a0f4d6d19b5c83c5e8d71d17e260
+2026-12-14 step7 published: insights-change-control-supplier-changes, en=1095 words, ar=907 words, commit ba72b0632423a0f4d6d19b5c83c5e8d71d17e260
