@@ -1,0 +1,108 @@
+{
+ "slug": "insights-change-control-supplier-changes",
+ "date": "2026-12-14",
+ "reference": "insights-dmf-cep-api-documents.html",
+ "en": {
+  "title": "Supplier Change Control: What Reaches Your Filing",
+  "description": "Supplier changes to site, route, specification, methods or packaging can make your regulatory filing inaccurate. How to get notice in time and assess each change.",
+  "h1": "When a supplier changes something, what reaches your filing",
+  "summary": "Suppliers change sites, routes, methods and packaging. Some of those changes make your registration dossier or technical file inaccurate. Here is how to tell which, and how to hear about them in time.",
+  "question": "When a supplier changes something, what reaches your regulatory filing?",
+  "answer": "Changes that alter what your filing describes usually reach it: a new manufacturing site, a different route of synthesis or starting material source, a widened specification, a replaced analytical method, or new primary packaging. The filing holder, not the supplier, assesses each change and decides with regulatory affairs whether a variation or notification is needed before use.",
+  "badge": "Quality",
+  "published": "Published 14 December 2026",
+  "body": "<p>Every supplier changes something eventually. A starting material comes from a new source, a reaction step is moved to a different vessel, an analytical method is updated, a packaging component is replaced, or production shifts to a second site. Most of these changes are routine for the supplier. Some of them are not routine for you, because your marketing authorisation, your registration dossier or your technical file describes the material as it was, not as it is now.</p>\n<p>The question a buyer has to answer is not whether the supplier is allowed to change things. It is which of those changes touch the information you have filed with a regulator, and how you find out in time to act before the changed material reaches your production line or your customers.</p>\n\n<h2>Why does a supplier change matter to your filing?</h2>\n<p>A regulatory filing is a description of a product and how it is controlled. For a finished medicine it names the API source, often the manufacturing site, the specification, the analytical methods and, through a DMF or a certificate of suitability, the route of synthesis. For a medical device the technical file describes components, materials, suppliers of critical parts, sterilisation and packaging. When the reality drifts away from that description, the filing is no longer accurate, and the holder of the filing is the one who answers for it.</p>\n<p>That holder is usually you, not the supplier. The supplier may have updated its own DMF or its own records correctly. Your dossier still has to be assessed against the change, and in many cases the regulator expects you to submit a variation or notification before you use the changed material.</p>\n\n<h2>Which supplier changes usually reach a filing?</h2>\n<p>The exact categories depend on your market, your product type and how the original filing was written. The changes below are the ones that most often need an assessment by the filing holder.</p>\n\n<h3>Site and route changes</h3>\n<p>A new manufacturing site, a transfer of production between sites, or a change to the route of synthesis almost always matters. Each can alter the impurity profile, the polymorphic form or the residual solvents, and each is normally named in the filing. A change of starting material supplier, or a change in how an intermediate is made, can have the same effect even if the final step looks identical.</p>\n\n<h3>Specification and method changes</h3>\n<p>A tightened specification is usually welcome but still needs recording. A widened limit, a deleted test or a replaced analytical method needs closer attention, because it can mean that a result which would once have failed now passes. Ask for the comparison data that supports the change, not only the new document.</p>\n\n<h3>Packaging, labelling and storage</h3>\n<p>A new primary packaging material, a different container closure or a revised storage condition can affect stability and, for a device, sterility. These changes are easy to miss because they rarely appear on the certificate of analysis.</p>\n\n<h3>Changes that usually stay internal</h3>\n<p>Replacing like for like equipment, correcting a typing error in a procedure or reorganising a warehouse rarely touches your filing. They should still be visible to you through the supplier's change control system, so that you can agree with that judgement rather than assume it.</p>\n\n<div class=\"callout\">\n<p><strong>The supplier decides whether to tell you. You decide whether it matters.</strong> A supplier can classify its own change as minor without knowing what your filing says. Your quality agreement should require notification of every change within agreed categories before shipment, so that the regulatory assessment is made by the person who holds the filing.</p>\n</div>\n\n<h2>How should change notification be set up with a supplier?</h2>\n<p>Change notification works when it is written down before supply starts. The <a href=\"/insights-quality-agreements-api-supply.html\">quality agreement with your API supplier</a> is the usual place. It should list the categories of change that must be notified in advance, say what information comes with the notice, such as a description, the reason, the supplier's own risk assessment and any supporting data, and state how much notice is given. Where a notice period would sit, verify the current expectation for your own market and dosage form and set it with your regulatory team rather than copying a figure from a template.</p>\n<!-- TODO-OWNER: verify typical advance notification periods for supplier changes in the buyer's markets before quoting any -->\n<p>The agreement should also say what happens if the change cannot be accepted in time. A supplier that has already switched its process may not be able to keep making the old material, so the realistic options are to hold enough stock of the approved material, to agree a transition period, or to qualify an alternative source in parallel.</p>\n\n<h2>What should you do when a change notice arrives?</h2>\n<p>Treat a notice as the start of an assessment, not a formality. A short, repeatable sequence helps.</p>\n<ul>\n<li>Log the notice in your own change control system, with the date it arrived and the batches it affects.</li>\n<li>Compare the change with what your filing actually says. This needs the dossier or technical file open, not memory.</li>\n<li>Ask for the supporting data: comparative batch results, updated impurity or stability data, revised method validation, an updated DMF or certificate of suitability where relevant.</li>\n<li>Decide, with regulatory affairs, whether a variation or notification is needed in each market where the product is registered, and which category it falls under.</li>\n<li>Decide whether to test the first changed batches more fully on receipt, and whether existing stock of the previous version should be kept separate.</li>\n<li>Record the decision and the reasoning, so that an inspector can see why a change was or was not filed.</li>\n</ul>\n\n<h2>Where do changes go unreported?</h2>\n<p>Most failures happen at a link in the chain rather than at the factory. A trader or distributor may receive a notice from the manufacturer and not pass it on, or may change the manufacturer behind a product without saying so. A supplier may treat a change of its own raw material supplier as outside the agreement. A new certificate of analysis format may quietly reveal a new site address. Reading documents on receipt, as described in our note on <a href=\"/insights-dmf-cep-api-documents.html\">the documents an API supplier should provide</a>, is one of the few ways to catch a change that nobody announced.</p>\n<p>Supplier audits and periodic reviews of the supplier's change log close the remaining gap. They show you what changed over the period, including changes the supplier judged too small to mention.</p>\n\n<p>Change control is part of how we approach <a href=\"/drug-apis.html\">API sourcing</a> and the supplier oversight we support through our <a href=\"/consultancy.html\">consultancy service</a>. It sits naturally beside the documents and agreements that set the terms of a supply relationship in the first place.</p>",
+  "faq": [
+   [
+    "Is the supplier responsible for filing a variation when it changes its process?",
+    "The supplier updates its own records, and its own DMF or certificate of suitability where it holds one. The holder of the marketing authorisation or registration remains responsible for assessing how the change affects their own filing and for submitting any variation or notification their regulator expects. Supplier updates support that work but do not replace it."
+   ],
+   [
+    "What information should come with a supplier change notice?",
+    "A useful notice describes what is changing and why, which batches will be the first affected, the supplier's own risk assessment, and the data behind it, such as comparative batch results, impurity or stability data and revised method validation. It should also name any updated DMF or certificate of suitability, so the buyer can assess the change against the filing."
+   ],
+   [
+    "What if a supplier changes without telling you?",
+    "Treat it as a quality event. Quarantine affected stock, ask the supplier for a full description and supporting data, and assess the change against your filing as if it had been notified. Then review the quality agreement and the supplier's approval status, because an unannounced change shows the notification system is not working as agreed."
+   ],
+   [
+    "Do trading companies pass on manufacturer change notices?",
+    "They should, but this is a common point of failure. When buying through a trader or distributor, the quality agreement should require that manufacturer change notices are passed on promptly and unedited, and that any change of manufacturer behind a product is notified before shipment. Checking site details on each certificate of analysis helps confirm it."
+   ]
+  ],
+  "faq_heading": "Frequently asked questions",
+  "related": [
+   [
+    "/insights-quality-agreements-api-supply.html",
+    "Quality agreements with API suppliers",
+    "Where change notification is written down."
+   ],
+   [
+    "/insights-dmf-cep-api-documents.html",
+    "API documents explained",
+    "COA, GMP, DMF and CEP: what each document actually proves."
+   ],
+   [
+    "/insights-manufacturer-or-trader.html",
+    "Manufacturer or trader?",
+    "How to tell a manufacturer from a trading company before you order."
+   ]
+  ]
+ },
+ "ar": {
+  "title": "ضبط تغييرات المورّد: ما الذي يصل إلى ملفك التنظيمي",
+  "description": "تغيير المورّد لموقع التصنيع أو مسار التخليق أو المواصفة أو طريقة التحليل أو التغليف قد يجعل ملفك التنظيمي غير دقيق. كيف تعرف به في وقته وتقيّم كل تغيير.",
+  "h1": "حين يغيّر المورّد شيئاً، ما الذي يصل إلى ملفك التنظيمي",
+  "summary": "المورّدون يغيّرون المواقع ومسارات التخليق وطرق التحليل والتغليف. وبعض هذه التغييرات يجعل ملف التسجيل أو الملف الفني لديك غير دقيق. هكذا تعرف أيها، وكيف تسمع بها في الوقت المناسب.",
+  "question": "حين يغيّر المورّد شيئاً، ما الذي يصل إلى ملفك التنظيمي؟",
+  "answer": "يصل إلى الملف عادةً كل تغيير يمس ما يصفه: موقع تصنيع جديد، أو مسار تخليق أو مصدر مادة بدء مختلف، أو مواصفة موسّعة، أو طريقة تحليل مستبدلة، أو تغليف أولي جديد. وصاحب الملف، لا المورّد، هو من يقيّم كل تغيير ويقرر مع الشؤون التنظيمية هل يلزم طلب تعديل أو إخطار قبل استخدام المادة.",
+  "badge": "الجودة",
+  "published": "نُشر في 14 ديسمبر 2026",
+  "body": "<p>كل مورّد يغيّر شيئاً في وقت ما. قد تأتي مادة بدء من مصدر جديد، أو تُنقل خطوة تفاعل إلى وعاء آخر، أو تُحدَّث طريقة تحليل، أو يُستبدل مكوّن تغليف، أو ينتقل الإنتاج إلى موقع ثانٍ. ومعظم هذه التغييرات روتيني بالنسبة إلى المورّد. لكن بعضها ليس روتينياً بالنسبة إليك، لأن ترخيص التسويق أو ملف التسجيل أو الملف الفني لديك يصف المادة كما كانت، لا كما أصبحت.</p>\n<p>والسؤال الذي على المشتري أن يجيب عنه ليس هل يحق للمورّد أن يغيّر، بل أي هذه التغييرات يمس المعلومات التي قدّمتها إلى الجهة التنظيمية، وكيف تعرف بها في الوقت المناسب لتتصرف قبل أن تصل المادة المتغيرة إلى خط إنتاجك أو إلى عملائك.</p>\n\n<h2>لماذا يهم تغيير المورّد ملفك التنظيمي؟</h2>\n<p>الملف التنظيمي وصف لمنتج ولطريقة ضبطه. ففي الدواء النهائي يسمّي مصدر المادة الفعالة، وكثيراً ما يسمّي موقع التصنيع، والمواصفة، وطرق التحليل، ومن خلال ملف DMF أو شهادة الملاءمة يصف مسار التخليق. وفي الجهاز الطبي يصف الملف الفني المكوّنات والمواد ومورّدي الأجزاء الحرجة والتعقيم والتغليف. وحين يبتعد الواقع عن هذا الوصف لا يعود الملف دقيقاً، ومن يُسأل عن ذلك هو صاحب الملف.</p>\n<p>وصاحب الملف في العادة أنت، لا المورّد. فقد يكون المورّد حدّث ملفه الخاص أو سجلاته على نحو صحيح، لكن ملفك أنت ما زال يحتاج إلى تقييم في ضوء التغيير، وفي حالات كثيرة تتوقع الجهة التنظيمية أن تقدّم طلب تعديل أو إخطاراً قبل أن تستخدم المادة المتغيرة.</p>\n\n<h2>أي تغييرات المورّد تصل عادةً إلى الملف؟</h2>\n<p>تعتمد الفئات الدقيقة على سوقك ونوع منتجك والطريقة التي كُتب بها الملف الأصلي. والتغييرات التالية هي الأكثر حاجة إلى تقييم من صاحب الملف.</p>\n\n<h3>تغيير الموقع أو مسار التخليق</h3>\n<p>الموقع الجديد للتصنيع، أو نقل الإنتاج بين موقعين، أو تغيير مسار التخليق، أمر مهم في كل الأحوال تقريباً. فكل منها قد يغيّر ملف الشوائب أو الشكل البلوري أو المذيبات المتبقية، وكل منها مذكور عادةً في الملف. وتغيير مورّد مادة البدء، أو طريقة تصنيع مادة وسيطة، قد يكون له الأثر نفسه حتى لو بدت الخطوة الأخيرة مطابقة.</p>\n\n<h3>تغيير المواصفة أو طريقة التحليل</h3>\n<p>تضييق المواصفة مرحّب به في الغالب، لكنه يحتاج إلى تسجيل. أما توسيع حد، أو حذف اختبار، أو استبدال طريقة تحليل، فيستحق انتباهاً أكبر، لأنه قد يعني أن نتيجة كانت سترسب سابقاً أصبحت تنجح الآن. فاطلب بيانات المقارنة التي تسند التغيير، لا الوثيقة الجديدة وحدها.</p>\n\n<h3>التغليف والوسم والتخزين</h3>\n<p>مادة تغليف أولي جديدة، أو نظام إغلاق مختلف للعبوة، أو شرط تخزين معدّل، كلها قد تؤثر في الثبات، وفي الجهاز الطبي قد تؤثر في التعقيم. ومن السهل أن تفوت هذه التغييرات لأنها نادراً ما تظهر في شهادة التحليل.</p>\n\n<h3>تغييرات تبقى داخلية في العادة</h3>\n<p>استبدال معدة بمثلها، أو تصحيح خطأ كتابي في إجراء، أو إعادة ترتيب مستودع، نادراً ما يمس ملفك. ومع ذلك ينبغي أن تبقى مرئية لك من خلال نظام ضبط التغيير لدى المورّد، حتى توافق على هذا الحكم بدلاً من أن تفترضه. فالحد بين التغيير الداخلي والتغيير الذي يمس الملف ليس واضحاً دائماً.</p>\n\n<div class=\"callout\">\n<p><strong>المورّد يقرر هل يخبرك، وأنت تقرر هل يهم الأمر.</strong> قد يصنّف المورّد تغييره على أنه طفيف دون أن يعرف ما يقوله ملفك. لذلك ينبغي أن تلزمه اتفاقية الجودة بالإخطار عن كل تغيير ضمن فئات متفق عليها قبل الشحن، حتى يجري التقييم التنظيمي على يد من يملك الملف.</p>\n</div>\n\n<h2>كيف يُنظَّم الإخطار بالتغيير مع المورّد؟</h2>\n<p>ينجح الإخطار بالتغيير حين يُكتب قبل بدء التوريد. والمكان المعتاد لذلك هو <a href=\"/ar/insights-quality-agreements-api-supply.html\">اتفاقية الجودة مع مورّد المواد الفعالة</a>. ينبغي أن تعدّد فئات التغيير التي يجب الإخطار بها مسبقاً، وأن تحدد المعلومات المرافقة للإخطار، مثل وصف التغيير وسببه وتقييم المورّد للمخاطر وأي بيانات داعمة، وأن تذكر مدة الإشعار. وحيث تقع مدة إشعار، تحقّق من التوقع الحالي في سوقك ولشكلك الصيدلاني، وحددها مع فريق الشؤون التنظيمية بدلاً من نسخ رقم من قالب جاهز.</p>\n<!-- TODO-OWNER: verify typical advance notification periods for supplier changes in the buyer's markets before quoting any -->\n<p>وينبغي أن تقول الاتفاقية أيضاً ماذا يحدث إن تعذّر قبول التغيير في الوقت المناسب. فالمورّد الذي غيّر عمليته فعلاً قد لا يستطيع الاستمرار في صنع المادة القديمة، والخيارات الواقعية حينئذ هي الاحتفاظ بمخزون كافٍ من المادة المعتمدة، أو الاتفاق على فترة انتقالية، أو تأهيل مصدر بديل بالتوازي.</p>\n\n<h2>ماذا تفعل حين يصلك إخطار بتغيير؟</h2>\n<p>تعامل مع الإخطار على أنه بداية تقييم لا إجراء شكلي. ويساعدك تسلسل قصير يتكرر في كل مرة.</p>\n<ul>\n<li>سجّل الإخطار في نظام ضبط التغيير لديك، مع تاريخ وصوله والتشغيلات التي يمسها.</li>\n<li>قارن التغيير بما يقوله ملفك فعلاً. وهذا يحتاج إلى فتح الملف التنظيمي أو الملف الفني، لا إلى الذاكرة.</li>\n<li>اطلب البيانات الداعمة: نتائج تشغيلات مقارنة، وبيانات محدّثة عن الشوائب أو الثبات، وتحقق معدّل من طريقة التحليل، وملف DMF أو شهادة ملاءمة محدّثة حيث ينطبق ذلك.</li>\n<li>قرّر مع الشؤون التنظيمية هل يلزم طلب تعديل أو إخطار في كل سوق سُجّل فيها المنتج، وتحت أي فئة يقع.</li>\n<li>قرّر هل تختبر أولى التشغيلات المتغيرة اختباراً أوسع عند الاستلام، وهل يُفصل المخزون الحالي من الإصدار السابق.</li>\n<li>سجّل القرار وأسبابه، حتى يرى المفتش لماذا قُدّم التغيير أو لم يُقدَّم.</li>\n</ul>\n\n<h2>أين تضيع التغييرات دون إبلاغ؟</h2>\n<p>معظم الإخفاقات تقع في حلقة من السلسلة لا في المصنع نفسه. فقد يتلقى تاجر أو موزّع إخطاراً من المصنع ولا يمرّره، أو قد يغيّر المصنع الذي يقف خلف المنتج دون أن يقول ذلك. وقد يعدّ المورّد تغيير مورّد مواده الخام خارج نطاق الاتفاقية. وقد يكشف شكل جديد لشهادة التحليل عن عنوان موقع جديد بهدوء. وقراءة المستندات عند الاستلام، كما نشرح في مقالنا عن <a href=\"/ar/insights-dmf-cep-api-documents.html\">المستندات التي ينبغي أن يقدّمها مورّد المواد الفعالة</a>، من الطرق القليلة لالتقاط تغيير لم يعلن عنه أحد.</p>\n<p>وتسد عمليات تدقيق المورّد والمراجعة الدورية لسجل التغييرات لديه ما تبقى من فجوة، لأنها تُظهر ما تغيّر خلال الفترة، بما في ذلك تغييرات رآها المورّد أصغر من أن تُذكر.</p>\n\n<p>ضبط التغيير جزء من طريقتنا في <a href=\"/ar/drug-apis.html\">توريد المواد الفعالة</a>، ومن الإشراف على المورّدين الذي ندعمه عبر <a href=\"/ar/consultancy.html\">خدمة الاستشارات</a>. وهو يقع بطبيعته إلى جانب المستندات والاتفاقيات التي تضع شروط علاقة التوريد من البداية.</p>",
+  "faq": [
+   [
+    "هل المورّد مسؤول عن تقديم طلب التعديل حين يغيّر عمليته؟",
+    "يحدّث المورّد سجلاته، وملف DMF أو شهادة الملاءمة الخاصة به إن كان يملكها. أما صاحب ترخيص التسويق أو التسجيل فيبقى مسؤولاً عن تقييم أثر التغيير في ملفه هو، وعن تقديم أي طلب تعديل أو إخطار تتوقعه الجهة التنظيمية لديه. وتحديثات المورّد تسند هذا العمل لكنها لا تحل محله."
+   ],
+   [
+    "ما المعلومات التي ينبغي أن ترافق إخطار المورّد بالتغيير؟",
+    "الإخطار المفيد يصف ما الذي يتغير ولماذا، وأي التشغيلات ستكون أول ما يتأثر، وتقييم المورّد للمخاطر، والبيانات التي يستند إليها، مثل نتائج تشغيلات مقارنة وبيانات الشوائب أو الثبات والتحقق المعدّل من طريقة التحليل. وينبغي أن يذكر أي ملف DMF أو شهادة ملاءمة محدّثة، حتى يقيّم المشتري التغيير مقابل ملفه."
+   ],
+   [
+    "ماذا لو غيّر المورّد شيئاً دون أن يخبرك؟",
+    "تعامل معه على أنه حدث جودة. اعزل المخزون المتأثر، واطلب من المورّد وصفاً كاملاً وبيانات داعمة، وقيّم التغيير مقابل ملفك كما لو كان قد أُبلغ عنه. ثم راجع اتفاقية الجودة وحالة اعتماد المورّد، لأن التغيير غير المعلن يدل على أن نظام الإخطار لا يعمل كما اتُّفق عليه."
+   ],
+   [
+    "هل تمرّر شركات التجارة إخطارات التغيير من المصنع؟",
+    "ينبغي أن تفعل، لكن هذه نقطة إخفاق شائعة. فعند الشراء عبر تاجر أو موزّع، ينبغي أن تلزم اتفاقية الجودة بتمرير إخطارات المصنع فوراً ودون تعديل، وبالإخطار عن أي تغيير في المصنع الذي يقف خلف المنتج قبل الشحن. ومراجعة بيانات الموقع في كل شهادة تحليل تساعد على التأكد من ذلك."
+   ]
+  ],
+  "faq_heading": "أسئلة متكررة",
+  "related": [
+   [
+    "/ar/insights-quality-agreements-api-supply.html",
+    "اتفاقيات الجودة مع مورّدي المواد الفعالة",
+    "حيث يُكتب الإخطار بالتغيير."
+   ],
+   [
+    "/ar/insights-dmf-cep-api-documents.html",
+    "شرح مستندات المواد الفعالة",
+    "شهادة التحليل وGMP وDMF وCEP: ما الذي تثبته كل وثيقة."
+   ],
+   [
+    "/ar/insights-manufacturer-or-trader.html",
+    "مصنّع أم تاجر؟",
+    "كيف تميّز المصنّع من شركة التجارة قبل الطلب."
+   ]
+  ]
+ },
+ "card": {
+  "en": "Which supplier changes to site, route, specification, methods or packaging reach your regulatory filing, how notification should be agreed, and what to do when a notice arrives.",
+  "ar": "أي تغييرات المورّد في الموقع أو مسار التخليق أو المواصفة أو طرق التحليل أو التغليف تصل إلى ملفك التنظيمي، وكيف يُتفق على الإخطار، وماذا تفعل حين يصلك إخطار."
+ },
+ "card_title": {
+  "en": "Supplier changes and your filing",
+  "ar": "تغييرات المورّد وملفك التنظيمي"
+ },
+ "backlink_from": "insights-quality-agreements-api-supply"
+}
