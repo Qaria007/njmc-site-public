@@ -144,3 +144,4 @@
 2026-12-28 step4 gates passed on new pages (first attempt)
 2026-12-28 step5 wired into index/sitemap, backlink from insights-free-sale-certificates-legalisation, topics.md updated
 2026-12-28 step6 site-wide gates: only 6 known pre-existing failures remain
+2026-12-28 step7 published: insights-packaging-labelling-pharma-imports, en=1066 words, ar=896 words, commit bd0ea0e42bba7f870511bf45e43a2411b7c0afad
