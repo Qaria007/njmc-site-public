@@ -1,0 +1,108 @@
+{
+ "slug": "insights-packaging-labelling-pharma-imports",
+ "date": "2026-12-28",
+ "reference": "insights-dmf-cep-api-documents.html",
+ "en": {
+  "title": "Pharmaceutical Import Packaging and Labelling Documents",
+  "description": "Customs checks the invoice, packing list, shipping marks and origin against the cartons. The regulator checks labels against the approved product. Both must match.",
+  "h1": "Pharmaceutical import packaging and labelling documents: what customs and the regulator each want",
+  "summary": "Customs and the health regulator both read the packaging of an imported medical shipment, but for different reasons. Here is what each one relies on, where they pull apart, and how to prepare the documents before the goods are packed.",
+  "question": "Which packaging and labelling documents do customs and the regulator each want?",
+  "answer": "Customs wants a commercial invoice, packing list, shipping marks and origin evidence that match the cartons it opens. The health regulator wants labels, cartons and leaflets that match the approved product, in the required language and content. The lot number, product name and manufacturer must read identically on every document and every label.",
+  "badge": "Documentation",
+  "published": "Published 28 December 2026",
+  "faq_heading": "Frequently asked questions",
+  "body": "<p>A pharmaceutical or medical shipment is examined twice at the border, by two authorities asking different questions. Customs wants to know whether the goods are what the declaration says they are: the right description, the right quantity, the right origin and the right value. The health regulator wants to know whether the product in the carton is the product it approved, labelled in the way it requires. Both read the packaging. Neither reads it for the same reason.</p>\n<p>Most delays at clearance come from a gap between those two readings. A label that satisfies the regulator can still disagree with the invoice. A carton marked perfectly for customs can still carry artwork the regulator never saw. The fix is to know, before the goods are packed, which documents each authority relies on and where they must agree.</p>\n<p>The detailed rules differ by country and by product type, and they change. Treat what follows as the structure of the problem, and confirm the current requirements with the customs authority and the regulator in your own market before the order is packed.</p>\n<!-- TODO-OWNER: verify the current import labelling and customs documentation requirements for each target market and product type -->\n\n<h2>Which pharmaceutical import packaging and labelling documents does customs want?</h2>\n<p>Customs works from the commercial documents and checks the physical goods against them. Its interest in packaging is largely about identity, count and origin.</p>\n<ul>\n<li><strong>Commercial invoice.</strong> The product description, quantity, unit price and value. The description should match the label closely enough that an officer opening a carton can see they are the same goods.</li>\n<li><strong>Packing list.</strong> The number of cartons or drums, what each contains, and the gross and net weights. It is the document customs uses to choose and check a carton.</li>\n<li><strong>Shipping marks.</strong> The marks printed on each outer carton or drum, which should tie that package to the packing list and the transport document.</li>\n<li><strong>Certificate of origin and origin marking.</strong> Where origin matters for duty or for an import permit, the country stated on the certificate should match any origin marking on the packaging.</li>\n<li><strong>Safety data sheet and transport declarations.</strong> For materials that are hazardous in transport, the classification on the outer packaging should agree with the transport documents.</li>\n</ul>\n<p>Customs may also ask for an import permit or a registration reference issued by the health regulator before it releases medical goods. That document comes from the regulatory side, but customs checks that it is present and that it covers the goods declared.</p>\n\n<h2>What does the health regulator look for in the labelling?</h2>\n<p>The regulator reads the label as part of the product. For a registered medicine or device, the label and any leaflet were usually reviewed as part of the registration, and what arrives should match what was approved.</p>\n\n<h3>Finished medicines and medical devices</h3>\n<p>Expect the regulator to compare the unit label, the outer carton and any patient leaflet with the approved versions. The usual points are the product name, strength or model, lot number, expiry date, storage condition, the manufacturer's name and address, and the registration or listing number where the market requires one to appear. Many markets require labelling in their official language, and some require the local importer or authorised representative to be named. Devices often carry symbols in place of words, and the regulator will expect those symbols to follow the standard it recognises.</p>\n\n<h3>APIs and excipients in bulk</h3>\n<p>A drum of active ingredient has no patient leaflet, but its label still matters. It should state the material name and grade, the lot number, the manufacturer, the date of manufacture, the retest or expiry date, and the storage condition. The regulator, and later your own quality unit, will match that label to the <a href=\"/insights-what-a-certificate-of-analysis-must-contain.html\">certificate of analysis</a> and to the supplier named in any registration that uses the material.</p>\n\n<div class=\"callout\">\n<p><strong>One lot, one description, everywhere.</strong> The lot number, the product name and the manufacturer must read the same on the label, the carton, the invoice, the packing list, the certificate of analysis and the certificate of origin. Most clearance holds that look like regulatory problems turn out to be one document that disagrees with the others.</p>\n</div>\n\n<h2>Where do customs and the regulator disagree about packaging?</h2>\n<p>They rarely contradict each other outright, but they pull in different directions. Customs prefers a plain commercial description that maps onto a tariff heading. The regulator prefers the exact approved name, which may include a strength, a pack size or a model code. If the invoice uses one and the label the other, an officer may hold the goods while someone explains that they are the same thing. Agree a single product description that carries both, and use it on every document.</p>\n<p>Local relabelling is the other common conflict. Some markets allow an importer to add a local language sticker after arrival, under conditions the regulator sets. Others expect the goods to arrive already labelled for the market. If the supplier ships unlabelled stock expecting you to sticker it, and your regulator does not allow that for the product type, the goods cannot be released as they are. Ask your regulator who may relabel, where and under what controls, before the supplier prints anything.</p>\n<!-- TODO-OWNER: verify whether local relabelling or over-stickering is permitted for the product type in each target market -->\n\n<h2>How should a buyer prepare the documents before shipment?</h2>\n<p>Most of this work is cheap if it is done before printing and expensive if it is done at the port.</p>\n<ul>\n<li>Send the supplier your market's labelling requirements in writing, and ask for proof artwork for every label and carton before production.</li>\n<li>Check the artwork against the registered labelling, if the product is registered, and approve it in writing.</li>\n<li>Ask for draft invoice and packing list before dispatch, and compare the description, lot numbers and quantities with the artwork and the certificate of analysis.</li>\n<li>Ask for photographs of labelled cartons and unit packs from the finished lot, so you see what will arrive rather than what was planned.</li>\n<li>Keep the approved artwork with the purchase order, so the <a href=\"/insights-incoming-goods-inspection.html\">inspection on arrival</a> has something to check the labels against.</li>\n</ul>\n<p>Where the product also needs a <a href=\"/insights-free-sale-certificates-legalisation.html\">free sale certificate</a> or another legalised document, make sure the product names on it match the label as well. A certificate that names the product differently from the carton creates the same doubt as an invoice that does.</p>\n\n<p>Matching documents to packaging is part of how we prepare orders of <a href=\"/medical-equipment.html\">medical equipment</a> and <a href=\"/drug-apis.html\">active pharmaceutical ingredients</a>, and buyers who want help setting up a checklist for their own market can raise it through our <a href=\"/consultancy.html\">consultancy service</a>.</p>",
+  "faq": [
+   [
+    "Can a missing label detail be corrected after the goods arrive?",
+    "Sometimes, but only where the regulator allows relabelling for that product type and under the controls it sets. In some markets the importer may add a local sticker in an approved facility; in others the goods must arrive correctly labelled. Ask the regulator before shipping, because a product that cannot be relabelled locally may have to be returned."
+   ],
+   [
+    "Who should approve label artwork before production?",
+    "The buyer, or whoever holds the registration in the importing market, should approve every label and carton in writing before the supplier prints. The approver checks the artwork against the registered labelling and the local requirements. A trader can carry the artwork between the parties, but the approval belongs to the party answerable to the regulator."
+   ],
+   [
+    "Why does the product description on the invoice matter to the regulator?",
+    "The regulator and customs often share information at the border, and an import permit is usually tied to a named product. If the invoice describes the goods differently from the label or the permit, either authority may hold the shipment until the difference is explained. One agreed description, used on every document, avoids that question."
+   ],
+   [
+    "Do bulk APIs need labelling in the local language?",
+    "Practice differs by market. Some regulators accept bulk API labels in English, others expect local language details or an added label on receipt. Whatever the language, the drum label should carry the material name, grade, lot, manufacturer, dates and storage condition. Confirm the current rule for your market before the order is packed."
+   ]
+  ],
+  "related": [
+   [
+    "/insights-free-sale-certificates-legalisation.html",
+    "Free sale certificates and legalisation",
+    "When a free sale certificate is needed and how it is legalised."
+   ],
+   [
+    "/insights-incoming-goods-inspection.html",
+    "Incoming goods inspection",
+    "What to check when imported pharmaceutical material arrives."
+   ],
+   [
+    "/insights-lot-records-receiving-materials.html",
+    "Lot records on receipt",
+    "What to record for each lot when materials arrive."
+   ]
+  ]
+ },
+ "ar": {
+  "title": "مستندات التغليف والملصقات في استيراد الأدوية",
+  "description": "تطابق الجمارك الفاتورة وقائمة التعبئة وعلامات الشحن والمنشأ مع الكراتين، وتطابق الجهة الرقابية الملصقات مع المنتج المعتمد، ويجب أن تتفق المستندات كلها.",
+  "h1": "مستندات التغليف والملصقات في استيراد الأدوية: ما الذي تريده الجمارك وما الذي تريده الجهة الرقابية",
+  "summary": "تقرأ الجمارك والجهة الصحية الرقابية تغليف الشحنة الطبية المستوردة، لكن لأسباب مختلفة. هذا ما تعتمد عليه كل منهما، وأين تختلفان، وكيف تجهّز المستندات قبل تعبئة البضاعة.",
+  "question": "ما مستندات التغليف والملصقات التي تريدها كل من الجمارك والجهة الرقابية؟",
+  "answer": "تريد الجمارك فاتورة تجارية وقائمة تعبئة وعلامات شحن ودليلاً على المنشأ تطابق الكراتين التي تفتحها. وتريد الجهة الصحية الرقابية ملصقات وكراتين ونشرات تطابق المنتج المعتمد باللغة والمحتوى المطلوبين. ويجب أن يُقرأ رقم التشغيلة واسم المنتج والمصنّع بالصيغة نفسها في كل مستند وعلى كل ملصق، حتى لا تُحتجز الشحنة.",
+  "badge": "التوثيق",
+  "published": "نُشر في 28 ديسمبر 2026",
+  "faq_heading": "أسئلة متكررة",
+  "body": "<p>تُفحص الشحنة الدوائية أو الطبية عند الحدود مرتين، من جهتين تطرح كل منهما سؤالاً مختلفاً. فالجمارك تريد أن تعرف هل البضاعة هي ما يقوله البيان الجمركي: الوصف الصحيح والكمية الصحيحة والمنشأ الصحيح والقيمة الصحيحة. أما الجهة الصحية الرقابية فتريد أن تعرف هل المنتج الذي في الكرتونة هو المنتج الذي اعتمدته، وهل وُسم بالطريقة التي تشترطها. وكلتاهما تقرأ التغليف، لكن لا تقرؤه أي منهما للسبب نفسه.</p>\n<p>ومعظم التأخير عند التخليص ينشأ من فجوة بين هاتين القراءتين. فالملصق الذي يرضي الجهة الرقابية قد يختلف مع الفاتورة، والكرتونة المعلَّمة على أحسن وجه للجمارك قد تحمل تصميماً لم تره الجهة الرقابية قط. والعلاج أن تعرف قبل تعبئة البضاعة أي المستندات تعتمد عليها كل جهة، وأين يجب أن تتطابق.</p>\n<p>وتختلف القواعد التفصيلية من بلد إلى آخر ومن نوع منتج إلى آخر، وهي تتغير. فاعتبر ما يلي بنية المسألة لا تفاصيلها، وتأكد من المتطلبات السارية لدى الجمارك والجهة الرقابية في سوقك قبل تعبئة الطلب.</p>\n<!-- TODO-OWNER: verify the current import labelling and customs documentation requirements for each target market and product type -->\n\n<h2>ما مستندات التغليف والملصقات التي تطلبها الجمارك في استيراد الأدوية؟</h2>\n<p>تعمل الجمارك انطلاقاً من المستندات التجارية، وتطابق البضاعة الفعلية معها. واهتمامها بالتغليف يدور في الغالب حول هوية البضاعة وعددها ومنشئها.</p>\n<ul>\n<li><strong>الفاتورة التجارية.</strong> وصف المنتج وكميته وسعر الوحدة وقيمته. وينبغي أن يطابق الوصف الملصق بقدر يكفي لأن يرى الموظف الذي يفتح كرتونة أنها البضاعة نفسها.</li>\n<li><strong>قائمة التعبئة.</strong> عدد الكراتين أو البراميل، ومحتوى كل منها، والوزن القائم والصافي. وهي المستند الذي تعتمد عليه الجمارك لاختيار كرتونة وفحصها.</li>\n<li><strong>علامات الشحن.</strong> العلامات المطبوعة على كل كرتونة خارجية أو برميل، وينبغي أن تربط هذه العبوة بقائمة التعبئة ومستند النقل.</li>\n<li><strong>شهادة المنشأ وعلامة المنشأ.</strong> حين يؤثر المنشأ في الرسوم أو في تصريح الاستيراد، ينبغي أن يطابق البلد المذكور في الشهادة أي علامة منشأ على التغليف.</li>\n<li><strong>صحيفة بيانات السلامة وإقرارات النقل.</strong> للمواد الخطرة أثناء النقل، ينبغي أن يتفق التصنيف المطبوع على التغليف الخارجي مع مستندات النقل.</li>\n</ul>\n<p>وقد تطلب الجمارك أيضاً تصريح استيراد أو رقم تسجيل صادراً عن الجهة الصحية قبل الإفراج عن البضاعة الطبية. وهذا المستند يأتي من الجانب الرقابي، لكن الجمارك تتحقق من وجوده ومن أنه يغطي البضاعة المصرّح بها.</p>\n\n<h2>ما الذي تبحث عنه الجهة الصحية الرقابية في الملصقات؟</h2>\n<p>تقرأ الجهة الرقابية الملصق بوصفه جزءاً من المنتج نفسه. ففي الدواء أو الجهاز المسجل، عادةً ما رُوجع الملصق والنشرة ضمن ملف التسجيل، وينبغي أن يطابق ما يصل ما اعتُمد.</p>\n\n<h3>الأدوية النهائية والأجهزة الطبية</h3>\n<p>توقّع أن تقارن الجهة الرقابية ملصق الوحدة والكرتونة الخارجية وأي نشرة للمريض بالنسخ المعتمدة. والنقاط المعتادة هي اسم المنتج وتركيزه أو طرازه، ورقم التشغيلة، وتاريخ الانتهاء، وشرط التخزين، واسم المصنّع وعنوانه، ورقم التسجيل أو الإدراج حيث يشترط السوق ظهوره. وكثير من الأسواق يشترط أن تكون الملصقات بلغته الرسمية، وبعضها يشترط ذكر المستورد المحلي أو الممثل المفوَّض. وكثيراً ما تحمل الأجهزة رموزاً بدل الكلمات، وستتوقع الجهة الرقابية أن تتبع هذه الرموز المعيار الذي تعترف به.</p>\n\n<h3>المواد الفعالة والسواغات السائبة</h3>\n<p>برميل المادة الفعالة لا يحمل نشرة للمريض، لكن ملصقه يظل مهماً. فينبغي أن يذكر اسم المادة ودرجتها، ورقم التشغيلة، والمصنّع، وتاريخ التصنيع، وتاريخ إعادة الاختبار أو الانتهاء، وشرط التخزين. وستطابق الجهة الرقابية، ثم إدارة الجودة لديك، هذا الملصق مع <a href=\"/ar/insights-what-a-certificate-of-analysis-must-contain.html\">شهادة التحليل</a> ومع المورّد المذكور في أي تسجيل يستخدم هذه المادة.</p>\n\n<div class=\"callout\">\n<p><strong>تشغيلة واحدة، ووصف واحد، في كل مكان.</strong> يجب أن يُقرأ رقم التشغيلة واسم المنتج والمصنّع بالصيغة نفسها على الملصق والكرتونة والفاتورة وقائمة التعبئة وشهادة التحليل وشهادة المنشأ. ومعظم حالات الاحتجاز عند التخليص التي تبدو مشكلات رقابية يتبيّن أنها مستند واحد يخالف بقية المستندات.</p>\n</div>\n\n<h2>أين تختلف الجمارك والجهة الرقابية حول التغليف؟</h2>\n<p>نادراً ما يتعارضان صراحة، لكنهما يميلان في اتجاهين مختلفين. فالجمارك تفضّل وصفاً تجارياً بسيطاً ينطبق على بند تعريفة، والجهة الرقابية تفضّل الاسم المعتمد بدقة، وقد يتضمن التركيز أو حجم العبوة أو رمز الطراز. فإن استخدمت الفاتورة الصيغة الأولى والملصق الصيغة الثانية، فقد يحتجز الموظف البضاعة إلى أن يشرح أحدهم أنهما الشيء نفسه. فاتفق على وصف واحد للمنتج يجمع الأمرين، واستخدمه في كل المستندات.</p>\n<p>وإعادة الوسم محلياً هي موضع الخلاف الشائع الآخر. فبعض الأسواق تسمح للمستورد بإضافة ملصق باللغة المحلية بعد الوصول، وفق شروط تضعها الجهة الرقابية، وبعضها يتوقع أن تصل البضاعة موسومة للسوق مسبقاً. فإن شحن المورّد البضاعة دون ملصقات محلية متوقعاً أن تضيفها أنت، ولم تسمح جهتك الرقابية بذلك لهذا النوع من المنتجات، فلا يمكن الإفراج عن البضاعة على حالها. فاسأل جهتك الرقابية من يحق له إعادة الوسم وأين وبأي ضوابط، قبل أن يطبع المورّد أي شيء.</p>\n<!-- TODO-OWNER: verify whether local relabelling or over-stickering is permitted for the product type in each target market -->\n\n<h2>كيف يجهّز المشتري المستندات قبل الشحن؟</h2>\n<p>معظم هذا العمل قليل الكلفة إن أُنجز قبل الطباعة، وباهظ الكلفة إن أُنجز في الميناء. وحين تشتري عبر تاجر، فالتاجر لا يطبع الملصقات بنفسه في العادة، لكن ينبغي أن يستطيع الحصول على التصاميم من المصنّع وإرسالها إليك للاعتماد، وأن ينقل ملاحظاتك إليه قبل بدء الإنتاج. فإن لم يستطع ذلك فاعتبره ثغرة في وضوح سلسلة التوريد، وعالجها قبل الطلب الأول، لا بعد أن تصل البضاعة إلى الميناء.</p>\n<ul>\n<li>أرسل إلى المورّد متطلبات الملصقات في سوقك كتابةً، واطلب نماذج تصميم لكل ملصق وكرتونة قبل الإنتاج.</li>\n<li>طابق التصميم مع الملصقات المسجلة إن كان المنتج مسجلاً، واعتمده كتابةً.</li>\n<li>اطلب مسودة الفاتورة وقائمة التعبئة قبل الإرسال، وقارن الوصف وأرقام التشغيلات والكميات بالتصميم وبشهادة التحليل.</li>\n<li>اطلب صوراً للكراتين وعبوات الوحدات الموسومة من التشغيلة المنتهية، حتى ترى ما سيصل فعلاً لا ما كان مخططاً.</li>\n<li>احفظ التصميم المعتمد مع أمر الشراء، حتى يجد <a href=\"/ar/insights-incoming-goods-inspection.html\">الفحص عند الوصول</a> ما يطابق الملصقات به.</li>\n</ul>\n<p>وحين يحتاج المنتج أيضاً إلى <a href=\"/ar/insights-free-sale-certificates-legalisation.html\">شهادة بيع حر</a> أو مستند مصدّق آخر، فتأكد من أن أسماء المنتجات فيه تطابق الملصق كذلك. فالشهادة التي تسمّي المنتج باسم يخالف الكرتونة تثير الشك نفسه الذي تثيره فاتورة مخالفة.</p>\n\n<p>مطابقة المستندات مع التغليف جزء من طريقتنا في تجهيز طلبات <a href=\"/ar/medical-equipment.html\">المعدات الطبية</a> و<a href=\"/ar/drug-apis.html\">المواد الفعالة الدوائية</a>، ويمكن للمشترين الذين يريدون مساعدة في إعداد قائمة تحقق لسوقهم أن يطرحوا ذلك عبر <a href=\"/ar/consultancy.html\">خدمة الاستشارات</a>.</p>",
+  "faq": [
+   [
+    "هل يمكن تصحيح نقص في بيانات الملصق بعد وصول البضاعة؟",
+    "أحياناً، لكن فقط حين تسمح الجهة الرقابية بإعادة الوسم لهذا النوع من المنتجات ووفق الضوابط التي تضعها. ففي بعض الأسواق يمكن للمستورد إضافة ملصق محلي في منشأة معتمدة، وفي غيرها يجب أن تصل البضاعة موسومة بشكل صحيح. فاسأل الجهة الرقابية قبل الشحن، لأن المنتج الذي لا يمكن إعادة وسمه محلياً قد يضطر إلى الإعادة."
+   ],
+   [
+    "من ينبغي أن يعتمد تصميم الملصقات قبل الإنتاج؟",
+    "المشتري، أو صاحب التسجيل في سوق الاستيراد، ينبغي أن يعتمد كل ملصق وكرتونة كتابةً قبل أن يطبع المورّد. ويطابق المعتمِد التصميم مع الملصقات المسجلة والمتطلبات المحلية. وقد ينقل التاجر التصاميم بين الأطراف، لكن الاعتماد يعود إلى الطرف المسؤول أمام الجهة الرقابية."
+   ],
+   [
+    "لماذا يهم وصف المنتج في الفاتورة الجهة الرقابية؟",
+    "كثيراً ما تتبادل الجهة الرقابية والجمارك المعلومات عند الحدود، وعادةً ما يرتبط تصريح الاستيراد بمنتج مسمّى. فإن وصفت الفاتورة البضاعة بغير ما يصفها الملصق أو التصريح، فقد تحتجز أي من الجهتين الشحنة حتى يُشرح الفرق. والوصف الواحد المتفق عليه في كل المستندات يمنع هذا السؤال."
+   ],
+   [
+    "هل تحتاج المواد الفعالة السائبة إلى ملصقات باللغة المحلية؟",
+    "تختلف الممارسة من سوق إلى آخر. فبعض الجهات الرقابية تقبل ملصقات المواد الفعالة السائبة بالإنجليزية، وبعضها يتوقع بيانات باللغة المحلية أو ملصقاً يُضاف عند الاستلام. وأياً كانت اللغة، ينبغي أن يحمل ملصق البرميل اسم المادة ودرجتها والتشغيلة والمصنّع والتواريخ وشرط التخزين. فتأكد من القاعدة السارية في سوقك قبل تعبئة الطلب."
+   ]
+  ],
+  "related": [
+   [
+    "/ar/insights-free-sale-certificates-legalisation.html",
+    "شهادات البيع الحر والتصديق",
+    "متى تلزم شهادة البيع الحر وكيف تُصدَّق."
+   ],
+   [
+    "/ar/insights-incoming-goods-inspection.html",
+    "فحص البضاعة الواردة",
+    "ما الذي تفحصه حين تصل المواد الدوائية المستوردة."
+   ],
+   [
+    "/ar/insights-lot-records-receiving-materials.html",
+    "سجلات التشغيلات عند الاستلام",
+    "ما الذي يُسجَّل لكل تشغيلة عند وصول المواد."
+   ]
+  ]
+ },
+ "card": {
+  "en": "What customs and the health regulator each check on the packaging and labels of an imported medical shipment, where they disagree, and how to align the documents before packing.",
+  "ar": "ما الذي تفحصه الجمارك والجهة الصحية الرقابية في تغليف الشحنة الطبية المستوردة وملصقاتها، وأين تختلفان، وكيف توحّد المستندات قبل التعبئة."
+ },
+ "card_title": {
+  "en": "Packaging and labelling documents for imports",
+  "ar": "مستندات التغليف والملصقات للاستيراد"
+ },
+ "backlink_from": "insights-free-sale-certificates-legalisation"
+}

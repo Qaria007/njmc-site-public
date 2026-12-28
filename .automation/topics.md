@@ -20,7 +20,6 @@ cloud writer's**, which has no network and must never guess at demand.
 
 | # | Slug | Badge | Working title (EN) | Target query | AEO question (the direct-answer H2) |
 |---|------|-------|--------------------|--------------|-------------------------------------|
-| 14 | `insights-packaging-labelling-pharma-imports` | Documentation | Packaging and labelling documents that customs and the regulator each want | pharmaceutical import packaging labelling documents | Which packaging and labelling documents do customs and the regulator each want? |
 | 20 | `insights-checking-iso-13485-certificate` | Medical Devices | Reading an ISO 13485 certificate: does it cover your product? | how to verify iso 13485 certificate | How do you check that an ISO 13485 certificate is valid and covers your product? |
 | 21 | `insights-choosing-medical-device-distributor` | Medical Devices | What a manufacturer should check before appointing a distributor | how to choose medical device distributor | What should a manufacturer check before appointing a medical device distributor? |
 | 22 | `insights-exclusive-distribution-terms` | Sourcing | Exclusive distribution of medical products: the terms worth settling first | exclusive distribution agreement medical products | Which commercial and regulatory terms should be settled before agreeing exclusive distribution? |
@@ -70,3 +69,4 @@ rather than inventing a new one.
 - `insights-free-sale-certificates-legalisation`, published 7 December 2026; query `free sale certificate legalisation medical import`; question "What is a free sale certificate and when does it need legalising?"
 - `insights-change-control-supplier-changes`, published 14 December 2026; query `supplier change control pharmaceutical filing`; question "When a supplier changes something, what reaches your regulatory filing?"
 - `insights-cold-chain-medical-shipments`, published 21 December 2026; query `cold chain qualification medical shipments`; question "What qualification should you ask for on a temperature sensitive shipment?"
+- `insights-packaging-labelling-pharma-imports`, published 28 December 2026; query `pharmaceutical import packaging labelling documents`; question "Which packaging and labelling documents do customs and the regulator each want?"
